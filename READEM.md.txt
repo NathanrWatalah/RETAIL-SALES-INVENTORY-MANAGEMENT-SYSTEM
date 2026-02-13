@@ -1,0 +1,51 @@
+##  Project Structure
+
+database/
+  - Database creation scripts
+  - Table definitions
+  - Stored procedures
+  - Sample data
+
+diagrams/
+  - ER diagram
+  - SQL Server diagram export
+
+documentation/
+  - Normalization explanation
+  - Design decisions
+
+---
+
+This project simulates a real-world retail database system 
+designed using production-level best practices in SQL Server.
+
+It includes:
+- Fully normalized schema
+- Transaction-safe stored procedures
+- Performance indexing
+- Reporting queries
+- Portfolio-ready structure
+##  Skills Demonstrated
+
+- SQL Server (T-SQL)
+- Database normalization (3NF)
+- Indexing strategy
+- Stored procedures
+- Window functions
+- Analytical SQL queries
+- Performance optimization
+- Data integrity constraints
+
+---
+
+##  Example Analytical Query
+
+Top 5 Products by Sales:
+
+SELECT TOP 5
+    p.ProductName,
+    SUM(oi.Quantity) AS TotalSold
+FROM OrderItem oi
+JOIN Product p ON oi.ProductID = p.ProductID
+GROUP BY p.ProductName
+ORDER BY TotalSold DESC;
